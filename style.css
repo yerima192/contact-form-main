@@ -1,0 +1,170 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #E0F2E7;
+}
+
+.contenair {
+    width: 30%;
+    height: 60%;
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+
+
+}
+
+h2 {
+    color: #273B3F;
+    text-align: start;
+}
+
+.name {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+
+
+}
+
+.grand {
+    line-height: 1px;
+    width: 100%;
+
+
+}
+
+.grand input {
+    border-radius: 6px;
+    border: solid 2px #C2CACA;
+    padding: 7px;
+    width: 90%;
+    text-align: start;
+    outline: none;
+}
+
+.grand input:hover {
+    border: #0C7D69 2px solid;
+}
+
+.grand p {
+    text-align: start;
+    margin-left: 6px;
+    color: #ABAFAE;
+}
+
+span {
+    color: red;
+}
+
+.mail p {
+
+    text-align: start;
+    margin-left: 6px;
+    color: #ABAFAE;
+}
+
+.mail input {
+    border-radius: 6px;
+    border: solid 2px #C2CACA;
+    padding: 7px;
+    width: 95%;
+    text-align: start;
+    outline: none;
+}
+
+.mail input:hover {
+    border: #0C7D69 2px solid;
+}
+
+.name .radio {
+    border-radius: 6px;
+    padding: 7px;
+    width: 90%;
+    text-align: start;
+    border: solid 2px #C2CACA;
+
+
+}
+
+.radio label {
+    color: #ABAFAE;
+}
+
+.radio2 label {
+    color: #ABAFAE;
+}
+
+.radio1 {
+    width: 90%;
+}
+
+.radio1 p {
+    text-align: start;
+    margin-left: 6px;
+    color: #ABAFAE;
+}
+
+.radio2 {
+    border: solid 2px #C2CACA;
+    border-radius: 6px;
+    padding: 7px;
+    width: 90%;
+    text-align: start;
+    margin-top: 48px;
+}
+
+.radio input:hover {
+    border: #0C7D69 2px solid;
+
+}
+
+textarea {
+    width: 90%;
+    padding: 25px;
+    border-radius: 7px;
+    color: #A6AEB0;
+    outline: none;
+}
+
+textarea:hover {
+    border: #0C7D69 2px solid;
+}
+
+.box {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+
+}
+.box input{
+    accent-color: #0C7D69;
+} 
+
+.box p {
+    margin-left: 8px;
+    color: #ABAFAE;
+}
+
+.sub button {
+    width: 98%;
+    padding: 15px;
+    border-radius: 7px;
+    border: none;
+    background-color: #0C7D69;
+    color: white;
+}
+
+input {}
+
+@media (max-width: 768px) {
+    .contenair {
+        width: 100%;
+
+    }
+}
